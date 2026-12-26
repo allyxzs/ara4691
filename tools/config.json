@@ -1,0 +1,33 @@
+{
+ "n": 4691,
+ "name": "Maker Fairs Organizer",
+ "function": "maker fairs organizer with cards, collections, records and shared responsibilities",
+ "palette": "#bdb2ff",
+ "layout": "orbit",
+ "port": 46910,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  24.0,
+  2.67,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (fair exhibits)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 96 V44 M96 96 V44 M14 44 L60 20 L106 44 M14 44 h92\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M44 96 V68 h32 v28 M60 20 v12\" stroke=\"#bdb2ff\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"38\" r=\"5\" fill=\"#bdb2ff\"/></svg>"
+}
